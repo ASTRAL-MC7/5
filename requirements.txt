@@ -1,0 +1,14 @@
+name=requirements.txt
+fastapi
+uvicorn[standard]
+aiogram==2.25.1
+python-dotenv
+aiohttp
+SQLAlchemy==1.4.52
+asyncpg
+alembic
+aiofiles
+python-multipart
+ffmpeg-python
+apscheduler
+python-dateutil
